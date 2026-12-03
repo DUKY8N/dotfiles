@@ -3,7 +3,7 @@ brew "mas"
 brew "bat"
 brew "btop"
 brew "chezmoi"
-brew "colima" # Docker Desktop 대체
+brew "colima", start_service: true # Docker Desktop 대체, 로그인 시 자동 시작
 brew "convmv" # 파일명 인코딩 변환기
 brew "docker"
 brew "docker-compose"
