@@ -5,17 +5,17 @@ set -euo pipefail
 # .pacmanfile hash: {{ include ".pacmanfile" | sha256sum }}
 # .yayfile hash: {{ include ".yayfile" | sha256sum }}
 {{- if not $wsl }}
-# .pacmanfile-gui hash: {{ include ".pacmanfile-gui" | sha256sum }}
-# .yayfile-gui hash: {{ include ".yayfile-gui" | sha256sum }}
+# .pacmanfile-desktop hash: {{ include ".pacmanfile-desktop" | sha256sum }}
+# .yayfile-desktop hash: {{ include ".yayfile-desktop" | sha256sum }}
 {{- end }}
 
 source_dir="{{ .chezmoi.sourceDir }}"
 pacman_files=("$source_dir/.pacmanfile")
 yay_files=("$source_dir/.yayfile")
 {{- if not $wsl }}
-# desktop packages, skipped on WSL
-pacman_files+=("$source_dir/.pacmanfile-gui")
-yay_files+=("$source_dir/.yayfile-gui")
+# packages for real machines only; anything WSL should also get goes in .pacmanfile/.yayfile
+pacman_files+=("$source_dir/.pacmanfile-desktop")
+yay_files+=("$source_dir/.yayfile-desktop")
 {{- end }}
 
 # one package per line; "#" starts a comment
