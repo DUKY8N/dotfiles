@@ -39,6 +39,7 @@ brew "swiftly"
 brew "tealdeer" # tldr
 brew "tig"
 brew "tmux"
+brew "tree-sitter-cli"
 brew "uv"
 brew "vivid" # LS_COLORS 테마 적용 도구
 brew "yazi"

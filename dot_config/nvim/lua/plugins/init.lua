@@ -9,6 +9,7 @@ vim.pack.add({
     { src = 'https://github.com/neovim/nvim-lspconfig' },
     { src = 'https://github.com/nvim-mini/mini.icons' },
     { src = 'https://github.com/nvim-mini/mini.pairs' },
+    { src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
     { src = 'https://github.com/pablopunk/pi.nvim' },
     { src = 'https://github.com/saghen/blink.cmp' },
     { src = 'https://github.com/stevearc/conform.nvim' },
@@ -23,6 +24,11 @@ require('snacks').setup(require 'plugins.snacks')
 require('mason').setup {}
 require('mason-lspconfig').setup {}
 require('mason-tool-installer').setup(require 'plugins.mason-tool-installer')
+
+-- Treesitter
+if require('utils.treesitter').can_install_parsers() then
+    require('nvim-treesitter').install(require 'plugins.nvim-treesitter')
+end
 
 -- Formatting
 require('conform').setup(require 'plugins.conform')

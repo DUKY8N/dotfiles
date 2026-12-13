@@ -36,6 +36,7 @@
         { "PackageIdentifier": "oschwartz10612.Poppler" },
         { "PackageIdentifier": "sharkdp.fd" },
         { "PackageIdentifier": "sxyazi.yazi" },
+        { "PackageIdentifier": "tree-sitter.tree-sitter-cli" },
         { "PackageIdentifier": "twpayne.chezmoi" }
       ],
       "SourceDetails": {
