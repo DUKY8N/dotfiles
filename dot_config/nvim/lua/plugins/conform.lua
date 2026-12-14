@@ -9,7 +9,7 @@ return {
         jsonc = { 'prettier', timeout_ms = 500 },
         lua = { 'stylua' },
         markdown = { 'prettier' },
-        python = { 'ruff', 'ruff_format' },
+        python = { 'ruff_fix', 'ruff_format' },
         scss = { 'prettier' },
         typescript = { 'prettier', timeout_ms = 500 },
         typescriptreact = { 'prettier', timeout_ms = 500 },
