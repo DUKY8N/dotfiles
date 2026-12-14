@@ -6,6 +6,7 @@ return {
         'lua-language-server',
         'prettier',
         'ruff',
+        'rust-analyzer',
         'shellcheck',
         'stylua',
         'typescript-language-server',
