@@ -18,6 +18,8 @@ vim.pack.add({
     { src = 'https://github.com/uga-rosa/translate.nvim' },
 }, { load = true, confirm = false })
 
+require('mini.icons').setup {}
+
 -- Snacks
 require('snacks').setup(require 'plugins.snacks')
 
