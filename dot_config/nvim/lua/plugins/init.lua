@@ -41,7 +41,7 @@ require('lint').linters_by_ft = require 'plugins.nvim-lint'
 require('blink.cmp').setup(require 'plugins.blink-cmp')
 
 -- Other Plugins
-require('mini.ai').setup {}
+require('mini.ai').setup(require 'plugins.mini-ai')
 require('mini.pairs').setup {}
 require('nvim-surround').setup {}
 require('oil').setup {}
