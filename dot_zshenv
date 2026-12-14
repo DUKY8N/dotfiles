@@ -11,3 +11,6 @@ export XDG_STATE_HOME="$HOME/.local/state"
 
 # uv
 export PATH="$HOME/.local/bin:$PATH"
+
+# Vite+
+[[ -r "$XDG_CONFIG_HOME/vite-plus/env" ]] && source "$XDG_CONFIG_HOME/vite-plus/env"
