@@ -26,6 +26,7 @@
         { "PackageIdentifier": "Microsoft.VisualStudioCode" },
         { "PackageIdentifier": "Microsoft.WindowsTerminal" },
         { "PackageIdentifier": "Neovim.Neovim" },
+        { "PackageIdentifier": "Rustlang.Rustup" },
         { "PackageIdentifier": "SMPlayer.SMPlayer" },
         { "PackageIdentifier": "Zen-Team.Zen-Browser" },
         { "PackageIdentifier": "ajeetdsouza.zoxide" },
