@@ -1,0 +1,5 @@
+return {
+    view = {
+        style = 'sign',
+    },
+}

@@ -8,6 +8,7 @@ vim.pack.add({
     { src = 'https://github.com/mfussenegger/nvim-lint' },
     { src = 'https://github.com/neovim/nvim-lspconfig' },
     { src = 'https://github.com/nvim-mini/mini.ai' },
+    { src = 'https://github.com/nvim-mini/mini.diff' },
     { src = 'https://github.com/nvim-mini/mini.icons' },
     { src = 'https://github.com/nvim-mini/mini.pairs' },
     { src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
@@ -44,6 +45,7 @@ require('blink.cmp').setup(require 'plugins.blink-cmp')
 
 -- Other Plugins
 require('mini.ai').setup(require 'plugins.mini-ai')
+require('mini.diff').setup(require 'plugins.mini-diff')
 require('mini.pairs').setup {}
 require('nvim-surround').setup {}
 require('oil').setup {}
