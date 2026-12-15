@@ -45,6 +45,14 @@ vim.keymap.set({ 'n', 'v' }, '<leader>gB', function()
     Snacks.gitbrowse()
 end, { desc = 'Open GitHub in Browser' })
 
+vim.keymap.set('n', '<leader>gb', function()
+    Snacks.git.blame_line()
+end, { desc = 'Git blame line' })
+
+vim.keymap.set('n', '<leader>gl', function()
+    Snacks.picker.git_log_line()
+end, { desc = 'Git log line' })
+
 vim.keymap.set('n', '<leader>gg', function()
     Snacks.lazygit.open()
 end, { desc = 'Lazygit 열기' })
